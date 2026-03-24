@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+f1score/__init__.py
+f1score/f1scoreCalculator.py
+f1score.egg-info/PKG-INFO
+f1score.egg-info/SOURCES.txt
+f1score.egg-info/dependency_links.txt
+f1score.egg-info/requires.txt
+f1score.egg-info/top_level.txt

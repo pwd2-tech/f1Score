@@ -1,0 +1,31 @@
+Metadata-Version: 2.4
+Name: f1score
+Version: 0.0.1
+Author-email: John Doe <john.doe@emailaddress.com>
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: pandas>=2.1.4
+Requires-Dist: matplotlib>=3.10.3
+
+# f1score
+
+### Purpose
+
+This package allows you to calculate the f1-score of a machine learning model prediction.
+
+
+### Installation
+
+Run the command:
+`pip install git+https://github.com/pwd2/f1score.git`
+
+
+### Usage
+
+A quick example displaying how to import and use the package:
+
+````python
+import f1scoreCalculator
+
+f1score.calculate_f1(84, 9, 2, 5)
+````
